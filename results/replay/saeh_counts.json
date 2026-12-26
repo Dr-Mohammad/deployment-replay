@@ -1,0 +1,32 @@
+{
+ "osf": "osf.io/rnszw",
+ "code_freeze": "a86f0150ad2c1237ba367e3e73fc400bad573963",
+ "stage": "count (no outcome column read)",
+ "sha256": {
+  "ssa_egresos_2023.zip": "8ad3e2e8b9c4e532e3f9c0ba2624f42f28864a7d4c278025658901987274b2c2",
+  "ssa_egresos_2024.zip": "48225179ef83d32123735586e97b3384b6f7d1a04a7ac61d5bbcd75080b4b1bd",
+  "ssa_egresos_2025.zip": "e1f86cd24c8ca0d6bdc583119adad918899e6d37be0833c66e50d0413bcabfcd"
+ },
+ "n_admissions_cohort": 2510404,
+ "n_hospitals_train": 477,
+ "n_hospitals_certificate": 389,
+ "n_facility_codes": 1409,
+ "n_admissions_streams": 1007446,
+ "stream_size_quartiles": [
+  862.0,
+  1497.0,
+  3010.0
+ ],
+ "hospitals_with_enough_admissions": {
+  "50": 389,
+  "100": 389,
+  "200": 386
+ },
+ "certificate_hospitals_by_region": {
+  "north": 85,
+  "west_centre": 99,
+  "centre": 99,
+  "south": 106
+ },
+ "feasible": true
+}

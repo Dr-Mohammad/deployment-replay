@@ -1,0 +1,5935 @@
+{
+ "status": "POST_HOC (not registered; planned after the registered results)",
+ "seed": 20261226,
+ "alpha": 0.1,
+ "n_resplits": 200,
+ "n_bootstrap": 400,
+ "check": {
+  "largest_difference_from_registered_output": 0.0
+ },
+ "wrapped_cells": [
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9069072164948447,
+       "mean_bound": 0.08623505353317312
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8898969072164931,
+       "mean_bound": 0.08077726656302689
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9057216494845348,
+       "mean_bound": 0.08619893355831758
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026804123711335,
+       "mean_bound": 0.07043650109572842
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9305670103092774,
+       "mean_bound": 0.07359228802239293
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9028865979381435,
+       "mean_bound": 0.07063019214327408
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9021134020618546,
+       "mean_bound": 0.06956500264988806
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8997422680412355,
+       "mean_bound": 0.06958503916747422
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9007731958762875,
+       "mean_bound": 0.06942372125200535
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9078865979381434,
+       "mean_bound": 0.07339979579100808
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9062886597938139,
+       "mean_bound": 0.07256683376288159
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9066494845360815,
+       "mean_bound": 0.07310744476446038
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9037113402061844,
+       "mean_bound": 0.06352566982684801
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9244845360824736,
+       "mean_bound": 0.06814352206347131
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9042268041237104,
+       "mean_bound": 0.0651301003681543
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9048453608247413,
+       "mean_bound": 0.06274915534948486
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9096907216494833,
+       "mean_bound": 0.06274690074554319
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.905309278350514,
+       "mean_bound": 0.062464004627346456
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9041752577319585,
+       "mean_bound": 0.06951963519791005
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9087113402061847,
+       "mean_bound": 0.06825357653951256
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9026804123711331,
+       "mean_bound": 0.06817138194300748
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8999484536082467,
+       "mean_bound": 0.058340152632939464
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9228350515463914,
+       "mean_bound": 0.0636770703979293
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8994329896907205,
+       "mean_bound": 0.06015882917239997
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026288659793805,
+       "mean_bound": 0.057627456621848275
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9123711340206178,
+       "mean_bound": 0.05845171227554784
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9028865979381435,
+       "mean_bound": 0.05770266984659942
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9079896907216479,
+       "mean_bound": 0.29333395120893985
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8924226804123697,
+       "mean_bound": 0.2765913974520772
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9079896907216485,
+       "mean_bound": 0.2917614372175397
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026288659793805,
+       "mean_bound": 0.24104015179670246
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9228350515463908,
+       "mean_bound": 0.25130374506091346
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9038144329896899,
+       "mean_bound": 0.2441663454442802
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9031958762886595,
+       "mean_bound": 0.23665714475441224
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9207731958762874,
+       "mean_bound": 0.24062687853191092
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.903247422680411,
+       "mean_bound": 0.23683035249913398
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9081958762886586,
+       "mean_bound": 0.25204608041851306
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9094329896907203,
+       "mean_bound": 0.2492217025990115
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9085051546391739,
+       "mean_bound": 0.24994402864763457
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9059278350515443,
+       "mean_bound": 0.22444308879160044
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9192783505154632,
+       "mean_bound": 0.23545543998991122
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9062371134020606,
+       "mean_bound": 0.22977615046382677
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.906494845360823,
+       "mean_bound": 0.21733428596839077
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9120618556701019,
+       "mean_bound": 0.21942028441406886
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.90582474226804,
+       "mean_bound": 0.21667272001110713
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9049484536082463,
+       "mean_bound": 0.24079266022377763
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9077319587628853,
+       "mean_bound": 0.23583028277157614
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9027319587628854,
+       "mean_bound": 0.23493040227339534
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9009278350515452,
+       "mean_bound": 0.20843619597243668
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9244845360824737,
+       "mean_bound": 0.22147863329469308
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9022680412371129,
+       "mean_bound": 0.21043457208174965
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8993298969072154,
+       "mean_bound": 0.20364216708025362
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9191752577319582,
+       "mean_bound": 0.20649963933756724
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8998969072164941,
+       "mean_bound": 0.20327541540937186
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.90742268041237,
+       "mean_bound": 0.0592926250410847
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9076288659793811,
+       "mean_bound": 0.058516110283428305
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9076804123711333,
+       "mean_bound": 0.05867403206342108
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9068041237113391,
+       "mean_bound": 0.05435176857056789
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8906701030927827,
+       "mean_bound": 0.05281503268537843
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9058762886597925,
+       "mean_bound": 0.055415383474706585
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9058247422680394,
+       "mean_bound": 0.0520080351950253
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9071649484536068,
+       "mean_bound": 0.052075389893550365
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9070103092783494,
+       "mean_bound": 0.052175864685789
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9056185567010299,
+       "mean_bound": 0.05148574312517064
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9056701030927825,
+       "mean_bound": 0.05137379740567825
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9075773195876282,
+       "mean_bound": 0.05165310094949584
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9081443298969066,
+       "mean_bound": 0.04868166006617638
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9043298969072154,
+       "mean_bound": 0.04844315749841752
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9084020618556692,
+       "mean_bound": 0.04935934571835534
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9062371134020601,
+       "mean_bound": 0.046662394757378836
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9131443298969067,
+       "mean_bound": 0.04680397688475657
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.908144329896906,
+       "mean_bound": 0.046579464495658814
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9032989690721643,
+       "mean_bound": 0.047855350148271046
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9067525773195867,
+       "mean_bound": 0.04811679928492492
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9044329896907207,
+       "mean_bound": 0.04822645706033104
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9054639175257718,
+       "mean_bound": 0.04573491259861601
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8999999999999982,
+       "mean_bound": 0.045592616743935915
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9051030927835036,
+       "mean_bound": 0.0458614270302658
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.903659793814432,
+       "mean_bound": 0.04274888573611798
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9170618556701026,
+       "mean_bound": 0.043729842797983656
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9007731958762873,
+       "mean_bound": 0.0427668904325115
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9069587628865975,
+       "mean_bound": 0.08773966109855451
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8816494845360809,
+       "mean_bound": 0.08202989569699401
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9051546391752561,
+       "mean_bound": 0.08735669856843505
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9027835051546385,
+       "mean_bound": 0.07138564942132712
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9263917525773192,
+       "mean_bound": 0.07395347857167243
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9027319587628859,
+       "mean_bound": 0.0712511520833295
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026288659793803,
+       "mean_bound": 0.06947806479569205
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9125773195876279,
+       "mean_bound": 0.07023044110443935
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9005670103092777,
+       "mean_bound": 0.06929276040399869
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9074742268041227,
+       "mean_bound": 0.07425535947744287
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9051030927835044,
+       "mean_bound": 0.07340945993700809
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.907164948453607,
+       "mean_bound": 0.07413993398493128
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9065463917525761,
+       "mean_bound": 0.0649465863467167
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9260309278350508,
+       "mean_bound": 0.06854256978607098
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9077835051546377,
+       "mean_bound": 0.0660844022191254
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9051030927835035,
+       "mean_bound": 0.06411934807829889
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9064948453608234,
+       "mean_bound": 0.06341242179244169
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9045876288659787,
+       "mean_bound": 0.06354961784750406
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9051030927835041,
+       "mean_bound": 0.07020888480175792
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9053608247422668,
+       "mean_bound": 0.0689014550799168
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9037113402061849,
+       "mean_bound": 0.06939938177854833
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8999999999999996,
+       "mean_bound": 0.05814237893489076
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9313402061855668,
+       "mean_bound": 0.0642738412858082
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9018556701030923,
+       "mean_bound": 0.06055135381355549
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9035051546391739,
+       "mean_bound": 0.05900453632124144
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9110824742268033,
+       "mean_bound": 0.05912479497253966
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.901443298969071,
+       "mean_bound": 0.0587849034337025
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9086082474226795,
+       "mean_bound": 0.3007638039266981
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.887731958762885,
+       "mean_bound": 0.2810007143531118
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.907061855670102,
+       "mean_bound": 0.2983678837479833
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9040206185566996,
+       "mean_bound": 0.2459171708089378
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9214432989690715,
+       "mean_bound": 0.25421316203384947
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9035567010309267,
+       "mean_bound": 0.24587255734674046
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9025773195876287,
+       "mean_bound": 0.23723297457863202
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9216494845360822,
+       "mean_bound": 0.2437704688195389
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9030412371134006,
+       "mean_bound": 0.23786323996067205
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9098969072164939,
+       "mean_bound": 0.25543318740259513
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9065463917525762,
+       "mean_bound": 0.2530409324044801
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9077319587628856,
+       "mean_bound": 0.2542089144869994
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9065463917525757,
+       "mean_bound": 0.23030106171180972
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9220618556701023,
+       "mean_bound": 0.23833306857805492
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9087113402061842,
+       "mean_bound": 0.2334345488034456
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9045876288659781,
+       "mean_bound": 0.22219304763125153
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9132474226804106,
+       "mean_bound": 0.22221109777637058
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9062371134020605,
+       "mean_bound": 0.2214412637400394
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9037628865979366,
+       "mean_bound": 0.2431034131551085
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9104639175257723,
+       "mean_bound": 0.23942126165375296
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9049484536082462,
+       "mean_bound": 0.23828562355796834
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8996907216494834,
+       "mean_bound": 0.21008110579736858
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9273195876288658,
+       "mean_bound": 0.22441410102634218
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9027835051546382,
+       "mean_bound": 0.21238566422657712
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8992783505154627,
+       "mean_bound": 0.2063160152467355
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.914072164948452,
+       "mean_bound": 0.20908569514077308
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8990721649484529,
+       "mean_bound": 0.2059999744888589
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9099999999999988,
+       "mean_bound": 0.061080507427943014
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9161340206185556,
+       "mean_bound": 0.06064613518223407
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9098453608247415,
+       "mean_bound": 0.06040402634717413
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9073195876288648,
+       "mean_bound": 0.05532137096256142
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8917010309278344,
+       "mean_bound": 0.05386209791620185
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9078350515463904,
+       "mean_bound": 0.055920566630631566
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.907371134020617,
+       "mean_bound": 0.05080236376570634
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9091752577319572,
+       "mean_bound": 0.05127115299511167
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9078350515463905,
+       "mean_bound": 0.05110695514751712
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9082989690721641,
+       "mean_bound": 0.05393967199357046
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9086597938144321,
+       "mean_bound": 0.052844589491914944
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9086597938144314,
+       "mean_bound": 0.053237568672122725
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9063917525773182,
+       "mean_bound": 0.04967915064401365
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9074742268041227,
+       "mean_bound": 0.05015199671316638
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9073711340206171,
+       "mean_bound": 0.05093073160495105
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9067010309278342,
+       "mean_bound": 0.047050186380519075
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9070103092783499,
+       "mean_bound": 0.04675988485948805
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9080927835051547,
+       "mean_bound": 0.04683601549348913
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "death",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9038659793814426,
+       "mean_bound": 0.04984000064954358
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9036597938144314,
+       "mean_bound": 0.04887271155462229
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.903092783505154,
+       "mean_bound": 0.049221322372846245
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9047422680412361,
+       "mean_bound": 0.04625672522299537
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.90742268041237,
+       "mean_bound": 0.046079790864756755
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9055154639175248,
+       "mean_bound": 0.04615481627714548
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9013402061855659,
+       "mean_bound": 0.044264249139329796
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8972680412371122,
+       "mean_bound": 0.043996887700280846
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9001030927835035,
+       "mean_bound": 0.0442069544255158
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9077835051546379,
+       "mean_bound": 0.20678511113396236
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8740206185566999,
+       "mean_bound": 0.19771110981884846
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9088144329896894,
+       "mean_bound": 0.2098972766739822
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9061340206185554,
+       "mean_bound": 0.17535463729570183
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9318556701030924,
+       "mean_bound": 0.18166374929289728
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9043814432989679,
+       "mean_bound": 0.17388508577575534
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9064432989690713,
+       "mean_bound": 0.16692189804627613
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9361855670103091,
+       "mean_bound": 0.17057426262816633
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.904999999999999,
+       "mean_bound": 0.16510583951485092
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.909381443298968,
+       "mean_bound": 0.1937356046973997
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9071134020618543,
+       "mean_bound": 0.19246299144581247
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9099484536082464,
+       "mean_bound": 0.19412803750169938
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9037628865979375,
+       "mean_bound": 0.17074821172941854
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9198453608247412,
+       "mean_bound": 0.17367007538259632
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9040721649484531,
+       "mean_bound": 0.17055977393495472
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9057731958762878,
+       "mean_bound": 0.16003799806915286
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9233505154639176,
+       "mean_bound": 0.16179309494867677
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9049484536082473,
+       "mean_bound": 0.15965853821530382
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.904381443298968,
+       "mean_bound": 0.1857268294441142
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9041237113402052,
+       "mean_bound": 0.18664700581955032
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9059278350515457,
+       "mean_bound": 0.18747727533539632
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9056185567010292,
+       "mean_bound": 0.16467369582040642
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9305670103092776,
+       "mean_bound": 0.16914405024006474
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9046907216494833,
+       "mean_bound": 0.16434903671646936
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9039690721649478,
+       "mean_bound": 0.15826790985948003
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9052061855670088,
+       "mean_bound": 0.15699758312607448
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9014948453608236,
+       "mean_bound": 0.15691132866016586
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.906546391752576,
+       "mean_bound": 0.6072947496002606
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8793814432989684,
+       "mean_bound": 0.585865540922211
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9063917525773186,
+       "mean_bound": 0.6126281733758524
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9053608247422672,
+       "mean_bound": 0.5326134274024528
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9315463917525763,
+       "mean_bound": 0.5462028878490555
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9050515463917516,
+       "mean_bound": 0.5284946717093272
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9065463917525759,
+       "mean_bound": 0.5081582978442438
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9343814432989681,
+       "mean_bound": 0.51819398257767
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9049484536082462,
+       "mean_bound": 0.5051982500231066
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.909072164948453,
+       "mean_bound": 0.5710710711389333
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9035051546391738,
+       "mean_bound": 0.5709097471770463
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9097938144329892,
+       "mean_bound": 0.5753998682415842
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9061340206185555,
+       "mean_bound": 0.5137978920507149
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9240206185567006,
+       "mean_bound": 0.524732431693198
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9047938144329883,
+       "mean_bound": 0.512138901082288
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9053608247422668,
+       "mean_bound": 0.4901387387614546
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9246391752577315,
+       "mean_bound": 0.4950914316051891
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9064432989690716,
+       "mean_bound": 0.4884696223691561
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9044329896907212,
+       "mean_bound": 0.5512363729292662
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9052061855670088,
+       "mean_bound": 0.5537406444041542
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9055670103092776,
+       "mean_bound": 0.5540438440627979
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.905927835051545,
+       "mean_bound": 0.5038730684092877
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9243814432989679,
+       "mean_bound": 0.5128295765001579
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9057216494845348,
+       "mean_bound": 0.5027818607453765
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.903402061855669,
+       "mean_bound": 0.48538631166288043
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.899845360824741,
+       "mean_bound": 0.482553292864174
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9006701030927826,
+       "mean_bound": 0.48240125656389926
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9070103092783495,
+       "mean_bound": 0.1850151901108211
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8881958762886587,
+       "mean_bound": 0.17834030543082954
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9057216494845346,
+       "mean_bound": 0.18615885314437988
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9059793814432977,
+       "mean_bound": 0.16713403531848806
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9082989690721636,
+       "mean_bound": 0.16790881573650618
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9062371134020605,
+       "mean_bound": 0.16681226040536276
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9045360824742255,
+       "mean_bound": 0.15271476067624332
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9260824742268033,
+       "mean_bound": 0.1577531025697393
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9042783505154627,
+       "mean_bound": 0.15286063235564276
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.907474226804123,
+       "mean_bound": 0.17220254468347343
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9014432989690714,
+       "mean_bound": 0.17136504768760347
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9065463917525765,
+       "mean_bound": 0.1744917741765018
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.907938144329896,
+       "mean_bound": 0.15800619388506598
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.911804123711339,
+       "mean_bound": 0.15770836754564496
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.906185567010308,
+       "mean_bound": 0.157395736232336
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9030412371134016,
+       "mean_bound": 0.14259520303224574
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.936494845360824,
+       "mean_bound": 0.14777899986030932
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.902835051546391,
+       "mean_bound": 0.14212349770683277
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "lightgbm",
+   "loss": "decision",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9027319587628854,
+       "mean_bound": 0.16344651185767034
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8913917525773181,
+       "mean_bound": 0.16276758955704135
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9048969072164939,
+       "mean_bound": 0.16556442450804723
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9072164948453597,
+       "mean_bound": 0.15005676267643694
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9162886597938134,
+       "mean_bound": 0.15178102116702635
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9082989690721636,
+       "mean_bound": 0.1495762305483852
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.900979381443298,
+       "mean_bound": 0.13654765089630633
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9315463917525773,
+       "mean_bound": 0.14234660096607063
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9002061855670093,
+       "mean_bound": 0.1374837453819927
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9086082474226796,
+       "mean_bound": 0.20881828406907407
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8727835051546378,
+       "mean_bound": 0.20048763732437536
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9073195876288652,
+       "mean_bound": 0.21145243777449063
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9064948453608238,
+       "mean_bound": 0.17657359019969238
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.932989690721649,
+       "mean_bound": 0.1831175084301025
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.90680412371134,
+       "mean_bound": 0.17466415846946678
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9063402061855659,
+       "mean_bound": 0.1667163410586288
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9341752577319583,
+       "mean_bound": 0.17229620816052474
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9045360824742252,
+       "mean_bound": 0.1648320237048322
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.911701030927834,
+       "mean_bound": 0.1987621800467579
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8915979381443283,
+       "mean_bound": 0.19407581668088217
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9106185567010301,
+       "mean_bound": 0.1999382368383563
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9035567010309273,
+       "mean_bound": 0.17156940111055088
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9215463917525766,
+       "mean_bound": 0.17519344443785204
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9052061855670095,
+       "mean_bound": 0.17079032820910103
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9072680412371125,
+       "mean_bound": 0.160873947228428
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9367525773195869,
+       "mean_bound": 0.16343270391452047
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9073195876288648,
+       "mean_bound": 0.15960277157161745
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9064432989690716,
+       "mean_bound": 0.19179688910997456
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8962371134020607,
+       "mean_bound": 0.1882786620529565
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9077319587628857,
+       "mean_bound": 0.19341518174740588
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9058762886597929,
+       "mean_bound": 0.1667386404755171
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9241237113402048,
+       "mean_bound": 0.17060823229009558
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9040721649484521,
+       "mean_bound": 0.16647976140691575
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9018556701030915,
+       "mean_bound": 0.15927400818216308
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9169587628865966,
+       "mean_bound": 0.15852138147810232
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9032474226804104,
+       "mean_bound": 0.1578173502236063
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9067525773195857,
+       "mean_bound": 0.6096053228640921
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8802577319587624,
+       "mean_bound": 0.5924421730305154
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9060824742268028,
+       "mean_bound": 0.6118045728033658
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9067525773195864,
+       "mean_bound": 0.5365492752635697
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9280927835051537,
+       "mean_bound": 0.5491346394002781
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9066494845360817,
+       "mean_bound": 0.5330769299704754
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9043814432989689,
+       "mean_bound": 0.5098132167501
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9193298969072157,
+       "mean_bound": 0.5223405814522212
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9053608247422669,
+       "mean_bound": 0.5072891082462513
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.911443298969072,
+       "mean_bound": 0.5819387300290897
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8935567010309264,
+       "mean_bound": 0.5736649800007233
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9098453608247417,
+       "mean_bound": 0.5851398745563617
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9052577319587617,
+       "mean_bound": 0.518609100340221
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9178350515463911,
+       "mean_bound": 0.5283496740057845
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9048453608247417,
+       "mean_bound": 0.5164163716356601
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.905463917525772,
+       "mean_bound": 0.49211775430906274
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9340206185567007,
+       "mean_bound": 0.49934352871167337
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9057216494845355,
+       "mean_bound": 0.4874288800123908
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9057216494845349,
+       "mean_bound": 0.563893944338265
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8963402061855661,
+       "mean_bound": 0.5567566644616216
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.906855670103092,
+       "mean_bound": 0.5677878799877561
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9066494845360817,
+       "mean_bound": 0.5089126105951133
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9273711340206168,
+       "mean_bound": 0.5164729774104394
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9046391752577311,
+       "mean_bound": 0.506458582079798
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9032474226804118,
+       "mean_bound": 0.4883786739441574
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9100515463917516,
+       "mean_bound": 0.48669759570961496
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9011855670103082,
+       "mean_bound": 0.48429219928693196
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 50,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9086082474226796,
+       "mean_bound": 0.19177401407789255
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8892783505154636,
+       "mean_bound": 0.18333215372674597
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9096907216494837,
+       "mean_bound": 0.19265419076582022
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9051030927835043,
+       "mean_bound": 0.1691613139618738
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9065463917525762,
+       "mean_bound": 0.1698384535591317
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9071134020618545,
+       "mean_bound": 0.17001037396279806
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9039690721649472,
+       "mean_bound": 0.15404351828701068
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9360309278350507,
+       "mean_bound": 0.16029000221812517
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.903195876288659,
+       "mean_bound": 0.1529285352826734
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 100,
+   "n_hospitals": 389,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9084536082474216,
+       "mean_bound": 0.176087108338793
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8915979381443289,
+       "mean_bound": 0.17409525024243952
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9087628865979379,
+       "mean_bound": 0.1787872172873368
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9053608247422666,
+       "mean_bound": 0.15925873837213422
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9216494845360819,
+       "mean_bound": 0.16031164471456258
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9073195876288647,
+       "mean_bound": 0.158420459719486
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9030927835051541,
+       "mean_bound": 0.14648860571095182
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9322164948453602,
+       "mean_bound": 0.1502140642019183
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9027319587628858,
+       "mean_bound": 0.14558928250778358
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "long_stay",
+   "model": "logistic_regression",
+   "loss": "decision",
+   "horizon": 200,
+   "n_hospitals": 386,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9055670103092781,
+       "mean_bound": 0.16697251981138175
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8953608247422664,
+       "mean_bound": 0.1664337121239042
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9063402061855661,
+       "mean_bound": 0.1702107655352082
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9078865979381432,
+       "mean_bound": 0.15383120672536787
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9184536082474218,
+       "mean_bound": 0.15448234746492318
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9090721649484528,
+       "mean_bound": 0.15303685966992184
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9008247422680407,
+       "mean_bound": 0.13912820294218267
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9303092783505152,
+       "mean_bound": 0.1443422507104055
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.901237113402061,
+       "mean_bound": 0.13890988962518544
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9009171597633129,
+       "mean_bound": 0.2415219551055821
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.922736686390532,
+       "mean_bound": 0.2491480511383275
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9006804733727813,
+       "mean_bound": 0.24230289130355565
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9017603550295855,
+       "mean_bound": 0.24384474312782636
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8609171597633127,
+       "mean_bound": 0.2339829769113696
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9024704142011829,
+       "mean_bound": 0.2435912262294825
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.902855029585799,
+       "mean_bound": 0.24401317085313526
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8276331360946753,
+       "mean_bound": 0.2289283876594231
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.903136094674556,
+       "mean_bound": 0.24412722548306487
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9016874999999999,
+       "mean_bound": 0.2367727395863143
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9216406249999998,
+       "mean_bound": 0.24273076898009713
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.900953125,
+       "mean_bound": 0.23692773148134363
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.900671875,
+       "mean_bound": 0.23773053839915556
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8400781250000001,
+       "mean_bound": 0.226379330058755
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9013593749999993,
+       "mean_bound": 0.2396384234024737
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9036250000000002,
+       "mean_bound": 0.23443225546237859
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8161562500000002,
+       "mean_bound": 0.22033632295071393
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.903375,
+       "mean_bound": 0.23520081684091354
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9002208835341363,
+       "mean_bound": 0.23203829948854832
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9250803212851403,
+       "mean_bound": 0.2377809210864561
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9010240963855419,
+       "mean_bound": 0.23271425934844267
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.898955823293172,
+       "mean_bound": 0.2318550915230685
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8305020080321287,
+       "mean_bound": 0.22282797139642935
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8992570281124495,
+       "mean_bound": 0.23326690838103198
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9001004016064249,
+       "mean_bound": 0.2260062177209753
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8158433734939764,
+       "mean_bound": 0.2155098876911962
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8997590361445778,
+       "mean_bound": 0.22690252437271227
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9003846153846154,
+       "mean_bound": 0.6794746476056293
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9220857988165686,
+       "mean_bound": 0.6980001470284889
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9004585798816562,
+       "mean_bound": 0.6825295214780863
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9003994082840233,
+       "mean_bound": 0.684317706824105
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.859156804733727,
+       "mean_bound": 0.6621036529227814
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9012869822485204,
+       "mean_bound": 0.6833053615860635
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9024852071005914,
+       "mean_bound": 0.6852872435131487
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8262869822485217,
+       "mean_bound": 0.6506380676665335
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9026775147928996,
+       "mean_bound": 0.6858477086726044
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9015156250000003,
+       "mean_bound": 0.6689821289504213
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9206406250000001,
+       "mean_bound": 0.6830646507831568
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9013593750000001,
+       "mean_bound": 0.6689848600098213
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9005625,
+       "mean_bound": 0.669958327382846
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8402187500000001,
+       "mean_bound": 0.6443725840181991
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9009687500000001,
+       "mean_bound": 0.6735642884021088
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026875000000009,
+       "mean_bound": 0.6638012862184506
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8131562500000001,
+       "mean_bound": 0.6304072821627595
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9031406250000004,
+       "mean_bound": 0.6659047078655975
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9003413654618468,
+       "mean_bound": 0.659080384156331
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9235943775100394,
+       "mean_bound": 0.6721145206066581
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9007831325301207,
+       "mean_bound": 0.6601495382365633
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8992971887550203,
+       "mean_bound": 0.6575714738298353
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8364056224899603,
+       "mean_bound": 0.6361699509740759
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8988353413654616,
+       "mean_bound": 0.6599983527298778
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.899598393574296,
+       "mean_bound": 0.6434339918567384
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8191767068273096,
+       "mean_bound": 0.6191070532255284
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8996184738955822,
+       "mean_bound": 0.6455197381728042
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "decision_0.2",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.8993491124260359,
+       "mean_bound": 0.14924589363111973
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8988017751479285,
+       "mean_bound": 0.1502651275505106
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.899408284023669,
+       "mean_bound": 0.15035993361339747
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8968934911242603,
+       "mean_bound": 0.1463444578116138
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8937426035502951,
+       "mean_bound": 0.14625129599487405
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8966715976331359,
+       "mean_bound": 0.1468031451926859
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8995857988165676,
+       "mean_bound": 0.14694802392273446
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8705177514792891,
+       "mean_bound": 0.1442452202153652
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9009023668639048,
+       "mean_bound": 0.14802359461674797
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "decision_0.2",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.8994062499999999,
+       "mean_bound": 0.1430568560749737
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8958437499999995,
+       "mean_bound": 0.1437016665157799
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8992499999999999,
+       "mean_bound": 0.14446014156124673
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8995781249999995,
+       "mean_bound": 0.13989304277426717
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8989687500000005,
+       "mean_bound": 0.14031602147977695
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9002812500000001,
+       "mean_bound": 0.1406441830015147
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9014375000000002,
+       "mean_bound": 0.14204781122934312
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.868234375,
+       "mean_bound": 0.13792927389200377
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9011875,
+       "mean_bound": 0.14366641574861952
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "lightgbm",
+   "loss": "decision_0.2",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.8999196787148597,
+       "mean_bound": 0.13822605031770338
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.901305220883534,
+       "mean_bound": 0.13965008064262
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8996787148594378,
+       "mean_bound": 0.13957262233993165
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9013654618473897,
+       "mean_bound": 0.13715663181301974
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9035341365461841,
+       "mean_bound": 0.13787634947715227
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9013253012048191,
+       "mean_bound": 0.13772010799007264
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8996586345381523,
+       "mean_bound": 0.13743339340155425
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8536746987951809,
+       "mean_bound": 0.13465637037862563
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8986345381526096,
+       "mean_bound": 0.14019945302776668
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9009319526627217,
+       "mean_bound": 0.25050292406219515
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9192603550295866,
+       "mean_bound": 0.2572103787126656
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9009171597633138,
+       "mean_bound": 0.2514944406039143
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9006804733727801,
+       "mean_bound": 0.25233459848744777
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8513757396449698,
+       "mean_bound": 0.2402701515655627
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9015384615384611,
+       "mean_bound": 0.2526924433257549
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9009911242603553,
+       "mean_bound": 0.24835900091248547
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8328994082840241,
+       "mean_bound": 0.2349353509981904
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9016715976331358,
+       "mean_bound": 0.2484043846686339
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9026249999999999,
+       "mean_bound": 0.24430499311610998
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9216250000000002,
+       "mean_bound": 0.25050803911806113
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9012343749999999,
+       "mean_bound": 0.24435414506500736
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9010624999999998,
+       "mean_bound": 0.24349269005967822
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8457656250000001,
+       "mean_bound": 0.23242708234774134
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9005625000000002,
+       "mean_bound": 0.2448725492295374
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9042031250000002,
+       "mean_bound": 0.24105525473644704
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8182499999999997,
+       "mean_bound": 0.22599161473279963
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9041874999999994,
+       "mean_bound": 0.24116102484290164
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "brier",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9023493975903604,
+       "mean_bound": 0.24000209053728397
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9229518072289156,
+       "mean_bound": 0.24523739854847354
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9027510040160642,
+       "mean_bound": 0.24085201852186666
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8996385542168674,
+       "mean_bound": 0.23777401908173043
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.837670682730924,
+       "mean_bound": 0.2285554161338784
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8978915662650603,
+       "mean_bound": 0.23878191224270742
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8999397590361444,
+       "mean_bound": 0.23099863307788915
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.824839357429719,
+       "mean_bound": 0.2209715717567038
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8980522088353403,
+       "mean_bound": 0.23226453311993137
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9007692307692307,
+       "mean_bound": 0.6984727088285325
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.919822485207101,
+       "mean_bound": 0.7145878886052214
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9009319526627221,
+       "mean_bound": 0.700843897966513
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9002810650887578,
+       "mean_bound": 0.7018412276509554
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8464349112426036,
+       "mean_bound": 0.6758054526528336
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9010946745562133,
+       "mean_bound": 0.7016896122641835
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9008431952662715,
+       "mean_bound": 0.6935421140602123
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8303402366863902,
+       "mean_bound": 0.663893910052099
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9009615384615383,
+       "mean_bound": 0.6947602514722248
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9028749999999997,
+       "mean_bound": 0.6847035701048653
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9208437500000004,
+       "mean_bound": 0.699112848873356
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9013437499999998,
+       "mean_bound": 0.6840631938764967
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9011093750000007,
+       "mean_bound": 0.6827876667079638
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8492812500000001,
+       "mean_bound": 0.6578444427570652
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9006250000000002,
+       "mean_bound": 0.6857608903309144
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9037343750000002,
+       "mean_bound": 0.6774750788116917
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8160781249999995,
+       "mean_bound": 0.6433648816714787
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9045937499999995,
+       "mean_bound": 0.677485379620481
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "log",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9017469879518071,
+       "mean_bound": 0.6747782782180047
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9229919678714854,
+       "mean_bound": 0.6872666831673608
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9022891566265056,
+       "mean_bound": 0.6769922477994847
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8996184738955826,
+       "mean_bound": 0.6703132008783841
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8435742971887558,
+       "mean_bound": 0.6490900945115896
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8981124497991969,
+       "mean_bound": 0.6727339340227863
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8985140562248997,
+       "mean_bound": 0.6543188062124891
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8258835341365466,
+       "mean_bound": 0.6319274964793122
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8975502008032124,
+       "mean_bound": 0.6572504479518143
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "decision_0.2",
+   "horizon": 50,
+   "n_hospitals": 1351,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9002218934911235,
+       "mean_bound": 0.15501903177504478
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9063757396449701,
+       "mean_bound": 0.1572010428056821
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.89957100591716,
+       "mean_bound": 0.15609624361213048
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8985798816568048,
+       "mean_bound": 0.15133306606781416
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8955917159763308,
+       "mean_bound": 0.15121782176903095
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8986982248520714,
+       "mean_bound": 0.15150902649755457
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8984023668639045,
+       "mean_bound": 0.15063254246512214
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8863461538461531,
+       "mean_bound": 0.14861303928854153
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8986834319526629,
+       "mean_bound": 0.15090353105345994
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "decision_0.2",
+   "horizon": 100,
+   "n_hospitals": 1282,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.8991406250000005,
+       "mean_bound": 0.14747547691844193
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9213906250000001,
+       "mean_bound": 0.15067084574696915
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8983125000000004,
+       "mean_bound": 0.14799936543136402
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.8992812500000003,
+       "mean_bound": 0.14445026629887717
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9060000000000002,
+       "mean_bound": 0.1454657724927808
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8993906250000001,
+       "mean_bound": 0.1447127008322192
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.9011718750000006,
+       "mean_bound": 0.1448820451369768
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8671406249999996,
+       "mean_bound": 0.14257099136222354
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9023749999999999,
+       "mean_bound": 0.1460508995514859
+      }
+     }
+    }
+   }
+  },
+  {
+   "task": "brazil_2021",
+   "model": "logistic_regression",
+   "loss": "decision_0.2",
+   "horizon": 200,
+   "n_hospitals": 999,
+   "looks": {
+    "50/0": {
+     "replay": {
+      "all": {
+       "coverage": 0.9019879518072292,
+       "mean_bound": 0.14233470989646896
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9247188755020074,
+       "mean_bound": 0.14587010778777937
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.9026907630522085,
+       "mean_bound": 0.14338093444225755
+      }
+     }
+    },
+    "100/50": {
+     "replay": {
+      "all": {
+       "coverage": 0.9024297188755014,
+       "mean_bound": 0.14226978890028585
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.9023694779116463,
+       "mean_bound": 0.14269534178087548
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8999598393574298,
+       "mean_bound": 0.14246362496229753
+      }
+     }
+    },
+    "200/150": {
+     "replay": {
+      "all": {
+       "coverage": 0.8993172690763052,
+       "mean_bound": 0.142240965304132
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": 0.8541767068273094,
+       "mean_bound": 0.13954893642824995
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": 0.8994578313253007,
+       "mean_bound": 0.143341571817472
+      }
+     }
+    }
+   }
+  }
+ ],
+ "simulation": [
+  {
+   "scenario": "normal",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.9012333333333333,
+   "mean_bound": 0.19270274159532788
+  },
+  {
+   "scenario": "normal",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.8960666666666666,
+   "mean_bound": 0.1913398473571049
+  },
+  {
+   "scenario": "normal",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.9000333333333334,
+   "mean_bound": 0.19265616770031826
+  },
+  {
+   "scenario": "normal",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.9022333333333333,
+   "mean_bound": 0.1900395475751948
+  },
+  {
+   "scenario": "normal",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.8903666666666666,
+   "mean_bound": 0.18726893650510099
+  },
+  {
+   "scenario": "normal",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.9028666666666666,
+   "mean_bound": 0.1897513713140958
+  },
+  {
+   "scenario": "normal",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.9024,
+   "mean_bound": 0.18739142282863885
+  },
+  {
+   "scenario": "normal",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.8878999999999999,
+   "mean_bound": 0.18452680971166188
+  },
+  {
+   "scenario": "normal",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.9029333333333334,
+   "mean_bound": 0.18709313831259153
+  },
+  {
+   "scenario": "normal",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.8981333333333333,
+   "mean_bound": 0.1851961643358676
+  },
+  {
+   "scenario": "normal",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8852000000000001,
+   "mean_bound": 0.1825644367266886
+  },
+  {
+   "scenario": "normal",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.8985,
+   "mean_bound": 0.18479654881781124
+  },
+  {
+   "scenario": "outliers",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.9035333333333333,
+   "mean_bound": 0.20518062182326474
+  },
+  {
+   "scenario": "outliers",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.9268000000000001,
+   "mean_bound": 0.21372540343159938
+  },
+  {
+   "scenario": "outliers",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.9039000000000001,
+   "mean_bound": 0.20514170859915837
+  },
+  {
+   "scenario": "outliers",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.9004666666666666,
+   "mean_bound": 0.1987222588838244
+  },
+  {
+   "scenario": "outliers",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.895,
+   "mean_bound": 0.19661303794239607
+  },
+  {
+   "scenario": "outliers",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.9010333333333332,
+   "mean_bound": 0.19853627294727375
+  },
+  {
+   "scenario": "outliers",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.9035666666666667,
+   "mean_bound": 0.1932107166042581
+  },
+  {
+   "scenario": "outliers",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.8892333333333333,
+   "mean_bound": 0.1902731388577067
+  },
+  {
+   "scenario": "outliers",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.9023333333333333,
+   "mean_bound": 0.19268893872628762
+  },
+  {
+   "scenario": "outliers",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.9030333333333332,
+   "mean_bound": 0.18994874738812106
+  },
+  {
+   "scenario": "outliers",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8881,
+   "mean_bound": 0.18716341050375232
+  },
+  {
+   "scenario": "outliers",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.9017333333333333,
+   "mean_bound": 0.18934686066683568
+  },
+  {
+   "scenario": "size",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.9012333333333333,
+   "mean_bound": 0.2264601069703802
+  },
+  {
+   "scenario": "size",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.8961666666666666,
+   "mean_bound": 0.22524088019379293
+  },
+  {
+   "scenario": "size",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.9011333333333333,
+   "mean_bound": 0.22712100554092715
+  },
+  {
+   "scenario": "size",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.8985333333333333,
+   "mean_bound": 0.21907576805540324
+  },
+  {
+   "scenario": "size",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.8731666666666668,
+   "mean_bound": 0.21357030764205504
+  },
+  {
+   "scenario": "size",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.8972666666666665,
+   "mean_bound": 0.21866571403787582
+  },
+  {
+   "scenario": "size",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.8987999999999999,
+   "mean_bound": 0.21394762032776898
+  },
+  {
+   "scenario": "size",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.8682333333333332,
+   "mean_bound": 0.20824829566049893
+  },
+  {
+   "scenario": "size",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.8982333333333333,
+   "mean_bound": 0.21340577111627898
+  },
+  {
+   "scenario": "size",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.8972,
+   "mean_bound": 0.2105684659284965
+  },
+  {
+   "scenario": "size",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8698333333333333,
+   "mean_bound": 0.20557949040329368
+  },
+  {
+   "scenario": "size",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.8972333333333333,
+   "mean_bound": 0.20999150391702887
+  },
+  {
+   "scenario": "drift",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.8976666666666666,
+   "mean_bound": 0.19633292837321314
+  },
+  {
+   "scenario": "drift",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.8951999999999998,
+   "mean_bound": 0.19502176855033085
+  },
+  {
+   "scenario": "drift",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.8997999999999999,
+   "mean_bound": 0.19639789228175444
+  },
+  {
+   "scenario": "drift",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.9015666666666666,
+   "mean_bound": 0.19576173407249187
+  },
+  {
+   "scenario": "drift",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.8726,
+   "mean_bound": 0.18998642496135204
+  },
+  {
+   "scenario": "drift",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.9013333333333332,
+   "mean_bound": 0.1956556581705967
+  },
+  {
+   "scenario": "drift",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.9009333333333334,
+   "mean_bound": 0.19533352275225127
+  },
+  {
+   "scenario": "drift",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.8547333333333333,
+   "mean_bound": 0.1865595778089714
+  },
+  {
+   "scenario": "drift",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.8994999999999999,
+   "mean_bound": 0.19481933337907628
+  },
+  {
+   "scenario": "drift",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.9018,
+   "mean_bound": 0.19732194140412307
+  },
+  {
+   "scenario": "drift",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8305333333333332,
+   "mean_bound": 0.1846374622564177
+  },
+  {
+   "scenario": "drift",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.9014,
+   "mean_bound": 0.1968391784359048
+  },
+  {
+   "scenario": "small_network",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.9218333333333334,
+   "mean_bound": 0.20096060937931273
+  },
+  {
+   "scenario": "small_network",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.8945000000000002,
+   "mean_bound": 0.19212055394421468
+  },
+  {
+   "scenario": "small_network",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.9196666666666666,
+   "mean_bound": 0.1996083831440522
+  },
+  {
+   "scenario": "small_network",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.915,
+   "mean_bound": 0.19810715945850554
+  },
+  {
+   "scenario": "small_network",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.8841666666666668,
+   "mean_bound": 0.18748453111650243
+  },
+  {
+   "scenario": "small_network",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.91,
+   "mean_bound": 0.19607526304527967
+  },
+  {
+   "scenario": "small_network",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.9248333333333335,
+   "mean_bound": 0.19676663641987033
+  },
+  {
+   "scenario": "small_network",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.8893333333333334,
+   "mean_bound": 0.1848695134570898
+  },
+  {
+   "scenario": "small_network",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.9246666666666666,
+   "mean_bound": 0.19396644018262357
+  },
+  {
+   "scenario": "small_network",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.9136666666666667,
+   "mean_bound": 0.19270335978968806
+  },
+  {
+   "scenario": "small_network",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8855000000000001,
+   "mean_bound": 0.18286879272054596
+  },
+  {
+   "scenario": "small_network",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.9138333333333334,
+   "mean_bound": 0.19022192581792755
+  },
+  {
+   "scenario": "new_differs",
+   "method": "replay",
+   "look": "50/0",
+   "coverage": 0.6627333333333334,
+   "mean_bound": 0.19235073514681897
+  },
+  {
+   "scenario": "new_differs",
+   "method": "random_effects",
+   "look": "50/0",
+   "coverage": 0.6564333333333333,
+   "mean_bound": 0.19152816670168613
+  },
+  {
+   "scenario": "new_differs",
+   "method": "wrapped",
+   "look": "50/0",
+   "coverage": 0.6638999999999998,
+   "mean_bound": 0.19227527711214257
+  },
+  {
+   "scenario": "new_differs",
+   "method": "replay",
+   "look": "100/50",
+   "coverage": 0.7101999999999999,
+   "mean_bound": 0.19607692740391414
+  },
+  {
+   "scenario": "new_differs",
+   "method": "random_effects",
+   "look": "100/50",
+   "coverage": 0.7110666666666667,
+   "mean_bound": 0.19583727817514085
+  },
+  {
+   "scenario": "new_differs",
+   "method": "wrapped",
+   "look": "100/50",
+   "coverage": 0.7343666666666667,
+   "mean_bound": 0.1982619729876899
+  },
+  {
+   "scenario": "new_differs",
+   "method": "replay",
+   "look": "200/150",
+   "coverage": 0.7623666666666666,
+   "mean_bound": 0.19996244473298103
+  },
+  {
+   "scenario": "new_differs",
+   "method": "random_effects",
+   "look": "200/150",
+   "coverage": 0.7610333333333333,
+   "mean_bound": 0.1994270148193346
+  },
+  {
+   "scenario": "new_differs",
+   "method": "wrapped",
+   "look": "200/150",
+   "coverage": 0.7841666666666666,
+   "mean_bound": 0.20186395726951165
+  },
+  {
+   "scenario": "new_differs",
+   "method": "replay",
+   "look": "400/350",
+   "coverage": 0.8028333333333333,
+   "mean_bound": 0.20254536589964225
+  },
+  {
+   "scenario": "new_differs",
+   "method": "random_effects",
+   "look": "400/350",
+   "coverage": 0.8042333333333335,
+   "mean_bound": 0.20212867439261917
+  },
+  {
+   "scenario": "new_differs",
+   "method": "wrapped",
+   "look": "400/350",
+   "coverage": 0.8199666666666667,
+   "mean_bound": 0.20392466078981794
+  }
+ ],
+ "analyses": {
+  "volume": {
+   "50/0": {
+    "replay": {
+     "all": {
+      "coverage": 0.9078865979381434,
+      "mean_bound": 0.07339979579100808
+     },
+     "volume_1": {
+      "coverage": 0.9534272009902522,
+      "mean_bound": 0.07018439809076289
+     },
+     "volume_2": {
+      "coverage": 0.9473283604810473,
+      "mean_bound": 0.07314805940148292
+     },
+     "volume_3": {
+      "coverage": 0.8209798994974874,
+      "mean_bound": 0.07692284410750845
+     },
+     "stream_1": {
+      "coverage": 0.9601844734819369,
+      "mean_bound": 0.06979581136036493
+     },
+     "stream_2": {
+      "coverage": 0.9467791411042945,
+      "mean_bound": 0.0733036019810785
+     },
+     "stream_3": {
+      "coverage": 0.8147450980392157,
+      "mean_bound": 0.07717565498505881
+     }
+    },
+    "by_volume": {
+     "all": {
+      "coverage": 0.9096907216494832,
+      "mean_bound": 0.07306090059578838
+     },
+     "volume_1": {
+      "coverage": 0.9158285625870339,
+      "mean_bound": 0.06076326744889523
+     },
+     "volume_2": {
+      "coverage": 0.9050083726594611,
+      "mean_bound": 0.06437233894067027
+     },
+     "volume_3": {
+      "coverage": 0.9082914572864321,
+      "mean_bound": 0.0945048020626291
+     },
+     "stream_1": {
+      "coverage": 0.9234435049961568,
+      "mean_bound": 0.06044834870893477
+     },
+     "stream_2": {
+      "coverage": 0.9044478527607362,
+      "mean_bound": 0.06641201978774104
+     },
+     "stream_3": {
+      "coverage": 0.9010196078431373,
+      "mean_bound": 0.0927307598730357
+     }
+    },
+    "mean_target": 0.03842342230634122,
+    "known_outcomes": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8916505590918238,
+        0.9288455614884574
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.9143831888581824,
+        0.9827213630463955
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.889994248956292,
+        0.9777856025039123
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.7920452113429641,
+        0.8845566263451902
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.9236161322887367,
+        0.9865300229715025
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.886714248892271,
+        0.9774021919204792
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.7867156994247221,
+        0.8816075699645595
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "by_volume": {
+      "all": {
+       "coverage": [
+        0.8845930262796364,
+        0.9232587577543735
+       ],
+       "coverage_minus_replay": [
+        -0.02488688338035378,
+        0.009861616300591519
+       ],
+       "bound_relative_to_replay": [
+        -0.06493424820773051,
+        0.05865438455738932
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.8705265718149702,
+        0.9305293082696712
+       ],
+       "coverage_minus_replay": [
+        -0.09152766080640068,
+        -0.008843835825450128
+       ],
+       "bound_relative_to_replay": [
+        -0.3050308136078781,
+        0.011556400780229766
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.8440036008843349,
+        0.9229721266835448
+       ],
+       "coverage_minus_replay": [
+        -0.08941351925047573,
+        -0.013926526859390009
+       ],
+       "bound_relative_to_replay": [
+        -0.2666793696438407,
+        -0.040296422759260125
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.8901722598578845,
+        0.9451674694632441
+       ],
+       "coverage_minus_replay": [
+        0.04384718223689396,
+        0.12531276297335195
+       ],
+       "bound_relative_to_replay": [
+        0.13292668495149096,
+        0.4247452600140309
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.8792942528735632,
+        0.9422725545730865
+       ],
+       "coverage_minus_replay": [
+        -0.08544763480819108,
+        -0.008962101440314408
+       ],
+       "bound_relative_to_replay": [
+        -0.2871167856650745,
+        -0.006179884511185801
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.8392234354109632,
+        0.9233208661859514
+       ],
+       "coverage_minus_replay": [
+        -0.08982248436880187,
+        -0.014599112171014854
+       ],
+       "bound_relative_to_replay": [
+        -0.21837288205364616,
+        -0.021614427636132184
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.8832979704797048,
+        0.9416285670674089
+       ],
+       "coverage_minus_replay": [
+        0.039405518431979474,
+        0.1263827488151658
+       ],
+       "bound_relative_to_replay": [
+        0.10948306687115085,
+        0.37978859123261177
+       ]
+      }
+     }
+    }
+   },
+   "100/50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9037113402061844,
+      "mean_bound": 0.06352566982684801
+     },
+     "volume_1": {
+      "coverage": 0.9667337149930373,
+      "mean_bound": 0.056421339427674834
+     },
+     "volume_2": {
+      "coverage": 0.9018115390470391,
+      "mean_bound": 0.06216373221374779
+     },
+     "volume_3": {
+      "coverage": 0.8417085427135679,
+      "mean_bound": 0.07214091096226147
+     },
+     "stream_1": {
+      "coverage": 0.9661798616448886,
+      "mean_bound": 0.05592720063022498
+     },
+     "stream_2": {
+      "coverage": 0.901840490797546,
+      "mean_bound": 0.06222657529355513
+     },
+     "stream_3": {
+      "coverage": 0.8418823529411765,
+      "mean_bound": 0.07260773076506027
+     }
+    },
+    "by_volume": {
+     "all": {
+      "coverage": 0.9101030927835042,
+      "mean_bound": 0.06575945474571036
+     },
+     "volume_1": {
+      "coverage": 0.91118675537676,
+      "mean_bound": 0.049309972454316495
+     },
+     "volume_2": {
+      "coverage": 0.9101841985081444,
+      "mean_bound": 0.06362226647809577
+     },
+     "volume_3": {
+      "coverage": 0.9089195979899497,
+      "mean_bound": 0.08465898266330411
+     },
+     "stream_1": {
+      "coverage": 0.9148347425057648,
+      "mean_bound": 0.0496997237371603
+     },
+     "stream_2": {
+      "coverage": 0.9088957055214724,
+      "mean_bound": 0.06393826949986418
+     },
+     "stream_3": {
+      "coverage": 0.9065098039215687,
+      "mean_bound": 0.08400928659097055
+     }
+    },
+    "mean_target": 0.03748842584081843,
+    "known_outcomes": [
+     50.0,
+     50.0,
+     50.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8839029070000926,
+        0.9247007424600419
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.9222932094940043,
+        0.9874605512308016
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.8475479380616174,
+        0.9563041142222966
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.7994012308803712,
+        0.8957497590941941
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.9224826274172944,
+        0.9875408697664998
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.8424545069676357,
+        0.9583385157545605
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.8036111100259018,
+        0.8967245230989406
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "by_volume": {
+      "all": {
+       "coverage": [
+        0.8820326206429299,
+        0.9224693041687598
+       ],
+       "coverage_minus_replay": [
+        -0.020206361536796304,
+        0.010943865357613646
+       ],
+       "bound_relative_to_replay": [
+        -0.014000928564657658,
+        0.10241655060051662
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.8662595199238406,
+        0.9270112163342065
+       ],
+       "coverage_minus_replay": [
+        -0.10424427347000148,
+        -0.025351593258180646
+       ],
+       "bound_relative_to_replay": [
+        -0.23652161482923964,
+        0.0023872933024210114
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.8601131215760641,
+        0.9322085969434247
+       ],
+       "coverage_minus_replay": [
+        -0.05766201480058349,
+        0.039999999999999925
+       ],
+       "bound_relative_to_replay": [
+        -0.11217358215104203,
+        0.12869297140386438
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.8870781140826102,
+        0.9434740814985957
+       ],
+       "coverage_minus_replay": [
+        0.02359692417284669,
+        0.11404459557586384
+       ],
+       "bound_relative_to_replay": [
+        0.08120997441758006,
+        0.444108219294686
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.8699718865766346,
+        0.9313775043454396
+       ],
+       "coverage_minus_replay": [
+        -0.09735098039215691,
+        -0.023648818501759705
+       ],
+       "bound_relative_to_replay": [
+        -0.21200844270232147,
+        0.004144420731670025
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.854927043916982,
+        0.9296584070664641
+       ],
+       "coverage_minus_replay": [
+        -0.0572838415519889,
+        0.03761114911080707
+       ],
+       "bound_relative_to_replay": [
+        -0.08889449143012303,
+        0.12261144092568589
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.8821511114132281,
+        0.9395667833049618
+       ],
+       "coverage_minus_replay": [
+        0.02075350602610864,
+        0.1101035918953923
+       ],
+       "bound_relative_to_replay": [
+        0.07351842464439351,
+        0.3988035182087882
+       ]
+      }
+     }
+    }
+   },
+   "200/150": {
+    "replay": {
+     "all": {
+      "coverage": 0.9048453608247413,
+      "mean_bound": 0.06274915534948486
+     },
+     "volume_1": {
+      "coverage": 0.947238124709887,
+      "mean_bound": 0.053742585562901526
+     },
+     "volume_2": {
+      "coverage": 0.9465672096209469,
+      "mean_bound": 0.06024132644751365
+     },
+     "volume_3": {
+      "coverage": 0.8187814070351759,
+      "mean_bound": 0.07447707441162943
+     },
+     "stream_1": {
+      "coverage": 0.9531129900076863,
+      "mean_bound": 0.0525666330186415
+     },
+     "stream_2": {
+      "coverage": 0.9326687116564417,
+      "mean_bound": 0.060964623979871825
+     },
+     "stream_3": {
+      "coverage": 0.8271372549019608,
+      "mean_bound": 0.07496444198352609
+     }
+    },
+    "by_volume": {
+     "all": {
+      "coverage": 0.9097938144329885,
+      "mean_bound": 0.06279753177169597
+     },
+     "volume_1": {
+      "coverage": 0.9084016710505957,
+      "mean_bound": 0.04962090155030148
+     },
+     "volume_2": {
+      "coverage": 0.911249809712285,
+      "mean_bound": 0.05664888730607513
+     },
+     "volume_3": {
+      "coverage": 0.9097047738693468,
+      "mean_bound": 0.08251345617740201
+     },
+     "stream_1": {
+      "coverage": 0.9093005380476556,
+      "mean_bound": 0.048533259460584004
+     },
+     "stream_2": {
+      "coverage": 0.9153374233128835,
+      "mean_bound": 0.05812111535359383
+     },
+     "stream_3": {
+      "coverage": 0.9046274509803922,
+      "mean_bound": 0.08213546532931314
+     }
+    },
+    "mean_target": 0.03710485215921453,
+    "known_outcomes": [
+     150.0,
+     150.0,
+     150.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.882855400640262,
+        0.9168241827976734
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.8973176029912711,
+        0.9713386519119003
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.916908973589023,
+        0.9780313051146384
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.7580638986316257,
+        0.8585401963037127
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.8985168343653251,
+        0.9739067549254664
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.909623065558171,
+        0.9770150293921581
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.7573495081394187,
+        0.8613000055716514
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "by_volume": {
+      "all": {
+       "coverage": [
+        0.8835829405157526,
+        0.9193278232729857
+       ],
+       "coverage_minus_replay": [
+        -0.015030068561382276,
+        0.017353728507991315
+       ],
+       "bound_relative_to_replay": [
+        -0.024842513333382624,
+        0.03924497682723536
+       ]
+      },
+      "volume_1": {
+       "coverage": [
+        0.865198948254966,
+        0.9267983220618653
+       ],
+       "coverage_minus_replay": [
+        -0.08603721757875749,
+        0.0015797731460155697
+       ],
+       "bound_relative_to_replay": [
+        -0.17519440144191897,
+        0.017584765961983457
+       ]
+      },
+      "volume_2": {
+       "coverage": [
+        0.8953749999999999,
+        0.9542278593680463
+       ],
+       "coverage_minus_replay": [
+        -0.06658475117314909,
+        0.017939402354175384
+       ],
+       "bound_relative_to_replay": [
+        -0.1250051133538446,
+        0.09531907315000104
+       ]
+      },
+      "volume_3": {
+       "coverage": [
+        0.8466174034448085,
+        0.905891544117647
+       ],
+       "coverage_minus_replay": [
+        0.023373360585930845,
+        0.1232408066777767
+       ],
+       "bound_relative_to_replay": [
+        0.039732226614611815,
+        0.15846596087570947
+       ]
+      },
+      "stream_1": {
+       "coverage": [
+        0.8628373806240743,
+        0.9439647706007869
+       ],
+       "coverage_minus_replay": [
+        -0.08599204122477226,
+        -0.0013526438857552649
+       ],
+       "bound_relative_to_replay": [
+        -0.1539101555619863,
+        0.011480119626088522
+       ]
+      },
+      "stream_2": {
+       "coverage": [
+        0.88959433490164,
+        0.9616279720779529
+       ],
+       "coverage_minus_replay": [
+        -0.05373053332841672,
+        0.0186374946874871
+       ],
+       "bound_relative_to_replay": [
+        -0.1050887434942625,
+        0.07985435603421268
+       ]
+      },
+      "stream_3": {
+       "coverage": [
+        0.8328315828041035,
+        0.9086084054308969
+       ],
+       "coverage_minus_replay": [
+        0.01963625660054228,
+        0.1140219446147558
+       ],
+       "bound_relative_to_replay": [
+        0.034007593070837984,
+        0.14021085459853178
+       ]
+      }
+     }
+    }
+   }
+  },
+  "wrapped": {
+   "50/0": {
+    "replay": {
+     "all": {
+      "coverage": 0.9078865979381434,
+      "mean_bound": 0.07339979579100808
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9062886597938139,
+      "mean_bound": 0.07256683376288159
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9066494845360815,
+      "mean_bound": 0.07310744476446038
+     }
+    },
+    "mean_target": 0.03842342230634122,
+    "known_outcomes": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8916505590918238,
+        0.9288455614884574
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.8825888187735589,
+        0.932186449607182
+       ],
+       "coverage_minus_replay": [
+        -0.025698219272165396,
+        0.01658302322748801
+       ],
+       "bound_relative_to_replay": [
+        -0.06546524431293624,
+        0.017396962401832895
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8880589579602899,
+        0.930585256044279
+       ],
+       "coverage_minus_replay": [
+        -0.011342358274655054,
+        0.008792702351698272
+       ],
+       "bound_relative_to_replay": [
+        -0.0410898367960584,
+        0.017551608777800792
+       ]
+      }
+     }
+    }
+   },
+   "100/50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9037113402061844,
+      "mean_bound": 0.06352566982684801
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9244845360824736,
+      "mean_bound": 0.06814352206347131
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9042268041237104,
+      "mean_bound": 0.0651301003681543
+     }
+    },
+    "mean_target": 0.03748842584081843,
+    "known_outcomes": [
+     50.0,
+     50.0,
+     50.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8839029070000926,
+        0.9247007424600419
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.9017466374872957,
+        0.947659872755195
+       ],
+       "coverage_minus_replay": [
+        -0.006947133219425244,
+        0.04665321120797578
+       ],
+       "bound_relative_to_replay": [
+        -0.02377675123098615,
+        0.1081093511611537
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.894307532576094,
+        0.9303035394030755
+       ],
+       "coverage_minus_replay": [
+        -0.006101972145100714,
+        0.02196370797805861
+       ],
+       "bound_relative_to_replay": [
+        -0.011055257920959405,
+        0.07182197597011653
+       ]
+      }
+     }
+    }
+   },
+   "200/150": {
+    "replay": {
+     "all": {
+      "coverage": 0.9048453608247413,
+      "mean_bound": 0.06274915534948486
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9096907216494833,
+      "mean_bound": 0.06274690074554319
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.905309278350514,
+      "mean_bound": 0.062464004627346456
+     }
+    },
+    "mean_target": 0.03710485215921453,
+    "known_outcomes": [
+     150.0,
+     150.0,
+     150.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.882855400640262,
+        0.9168241827976734
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.8882993410999173,
+        0.9306009272601445
+       ],
+       "coverage_minus_replay": [
+        -0.016437539903868266,
+        0.036757262966679353
+       ],
+       "bound_relative_to_replay": [
+        -0.037185416192256945,
+        0.058769133372504015
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8844380733348175,
+        0.9160180015374374
+       ],
+       "coverage_minus_replay": [
+        -0.012196253941989126,
+        0.012939070333500453
+       ],
+       "bound_relative_to_replay": [
+        -0.023889696907890636,
+        0.014097897697587248
+       ]
+      }
+     }
+    }
+   }
+  },
+  "delay_death": {
+   "50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9075257731958754,
+      "mean_bound": 0.07217876477204824
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.911443298969071,
+      "mean_bound": 0.07048082903590744
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9081958762886586,
+      "mean_bound": 0.07056811722933222
+     }
+    },
+    "mean_target": 0.03842342230634122,
+    "known_outcomes": [
+     27.0,
+     38.0,
+     44.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8967643704972402,
+        0.9352883192191679
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.8980081518181272,
+        0.9362682084128235
+       ],
+       "coverage_minus_replay": [
+        -0.01816043531827962,
+        0.021467744484431416
+       ],
+       "bound_relative_to_replay": [
+        -0.07247165410374334,
+        0.00840064455531084
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8953429249201972,
+        0.9339510125977779
+       ],
+       "coverage_minus_replay": [
+        -0.01479159787378384,
+        0.013290619320061682
+       ],
+       "bound_relative_to_replay": [
+        -0.0677886658350975,
+        0.021454835393409477
+       ]
+      }
+     }
+    }
+   },
+   "100": {
+    "replay": {
+     "all": {
+      "coverage": 0.9064432989690709,
+      "mean_bound": 0.06355541655192382
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9170618556701019,
+      "mean_bound": 0.06634751262713039
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9045876288659782,
+      "mean_bound": 0.06545473250613658
+     }
+    },
+    "mean_target": 0.03748842584081843,
+    "known_outcomes": [
+     73.0,
+     89.0,
+     94.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8847318994452822,
+        0.9258860498818107
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.8951906310984608,
+        0.9394223688617965
+       ],
+       "coverage_minus_replay": [
+        -0.015816051804527602,
+        0.036420272273667134
+       ],
+       "bound_relative_to_replay": [
+        -0.03240799101724551,
+        0.08315305582352218
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8973033540156304,
+        0.930497275985528
+       ],
+       "coverage_minus_replay": [
+        -0.009925504802938074,
+        0.025226124347667165
+       ],
+       "bound_relative_to_replay": [
+        -0.015171084090549736,
+        0.07282926435583557
+       ]
+      }
+     }
+    }
+   },
+   "200": {
+    "replay": {
+     "all": {
+      "coverage": 0.9046907216494837,
+      "mean_bound": 0.06351911605724332
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.8991237113402044,
+      "mean_bound": 0.0622350167851161
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9049999999999987,
+      "mean_bound": 0.06306476854888823
+     }
+    },
+    "mean_target": 0.03710485215921453,
+    "known_outcomes": [
+     173.0,
+     188.0,
+     193.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.883704790505772,
+        0.9173935276997962
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.8771116911565923,
+        0.9272224807135403
+       ],
+       "coverage_minus_replay": [
+        -0.025373617246926224,
+        0.029626801638898182
+       ],
+       "bound_relative_to_replay": [
+        -0.05324603111760142,
+        0.03866050175644555
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8885837726041284,
+        0.9184412855808354
+       ],
+       "coverage_minus_replay": [
+        -0.010058201377197052,
+        0.017758826670762454
+       ],
+       "bound_relative_to_replay": [
+        -0.025423833031473997,
+        0.01654506005048995
+       ]
+      }
+     }
+    }
+   }
+  },
+  "delay_long_stay": {
+   "50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9109793814432979,
+      "mean_bound": 0.19555492447178632
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.7537628865979373,
+      "mean_bound": 0.15229652572357505
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9061340206185555,
+      "mean_bound": 0.18605667729375866
+     }
+    },
+    "mean_target": 0.1281573444285767,
+    "known_outcomes": [
+     27.0,
+     38.0,
+     44.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.9016075863561117,
+        0.9354002885113362
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.721207713216432,
+        0.801259895917018
+       ],
+       "coverage_minus_replay": [
+        -0.19815411025116864,
+        -0.11754699516016492
+       ],
+       "bound_relative_to_replay": [
+        -0.27461265903116555,
+        -0.18849531587005153
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.894585457957893,
+        0.9287806415733737
+       ],
+       "coverage_minus_replay": [
+        -0.02310970482233221,
+        0.005680059665000878
+       ],
+       "bound_relative_to_replay": [
+        -0.08861282934395988,
+        -0.01962517958006667
+       ]
+      }
+     }
+    }
+   },
+   "100": {
+    "replay": {
+     "all": {
+      "coverage": 0.9089175257731951,
+      "mean_bound": 0.1849008089244303
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.7414432989690717,
+      "mean_bound": 0.14506136715973747
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9089690721649474,
+      "mean_bound": 0.18265117108203813
+     }
+    },
+    "mean_target": 0.12628243956208185,
+    "known_outcomes": [
+     73.0,
+     89.0,
+     94.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8898987499091188,
+        0.931047091540339
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.6944286679936817,
+        0.7859174072291026
+       ],
+       "coverage_minus_replay": [
+        -0.2158134442064752,
+        -0.1219310017225963
+       ],
+       "bound_relative_to_replay": [
+        -0.2584324581874458,
+        -0.1726952264122468
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.8902878094986981,
+        0.9288727027001157
+       ],
+       "coverage_minus_replay": [
+        -0.016282422684415394,
+        0.014151762388481736
+       ],
+       "bound_relative_to_replay": [
+        -0.04949696151964219,
+        0.015525827647753924
+       ]
+      }
+     }
+    }
+   },
+   "200": {
+    "replay": {
+     "all": {
+      "coverage": 0.9074742268041222,
+      "mean_bound": 0.16828725900372354
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.775257731958762,
+      "mean_bound": 0.14435289896332087
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9077319587628851,
+      "mean_bound": 0.16706906701176216
+     }
+    },
+    "mean_target": 0.12319870743432201,
+    "known_outcomes": [
+     173.0,
+     188.0,
+     193.0
+    ],
+    "ci": {
+     "replay": {
+      "all": {
+       "coverage": [
+        0.8861583669187448,
+        0.9272054543423427
+       ],
+       "coverage_minus_replay": [
+        0.0,
+        0.0
+       ],
+       "bound_relative_to_replay": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "random_effects": {
+      "all": {
+       "coverage": [
+        0.7323043002072599,
+        0.8250836803118812
+       ],
+       "coverage_minus_replay": [
+        -0.17594335782926546,
+        -0.08372328174821585
+       ],
+       "bound_relative_to_replay": [
+        -0.2118955188006978,
+        -0.1002353581288645
+       ]
+      }
+     },
+     "wrapped": {
+      "all": {
+       "coverage": [
+        0.891599162375334,
+        0.9302468252008651
+       ],
+       "coverage_minus_replay": [
+        -0.010599257818906069,
+        0.01859081089911006
+       ],
+       "bound_relative_to_replay": [
+        -0.030335233029694174,
+        0.01600076824251706
+       ]
+      }
+     }
+    }
+   }
+  },
+  "sex_women": {
+   "50/0": {
+    "replay": {
+     "all": {
+      "coverage": 0.9046067415730361,
+      "mean_bound": 0.06121643194672927
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.8987640449438226,
+      "mean_bound": 0.059369969671933615
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9037640449438229,
+      "mean_bound": 0.061688992208150786
+     }
+    },
+    "mean_target": 0.031032171678514547,
+    "known_outcomes": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "100/50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9038764044943842,
+      "mean_bound": 0.05569464456405118
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9004494382022494,
+      "mean_bound": 0.05642125426642366
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.902808988764047,
+      "mean_bound": 0.05637646006891148
+     }
+    },
+    "mean_target": 0.03148613069708753,
+    "known_outcomes": [
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "200/150": {
+    "replay": {
+     "all": {
+      "coverage": 0.9035955056179802,
+      "mean_bound": 0.0547789683178087
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9044382022471937,
+      "mean_bound": 0.05394046333379208
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9023033707865195,
+      "mean_bound": 0.054685711529357965
+     }
+    },
+    "mean_target": 0.031926722254830606,
+    "known_outcomes": [
+     150.0,
+     150.0,
+     150.0
+    ]
+   }
+  },
+  "sex_men": {
+   "50/0": {
+    "replay": {
+     "all": {
+      "coverage": 0.9048717948717944,
+      "mean_bound": 0.08332980912790587
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.8900641025641017,
+      "mean_bound": 0.08139529282336942
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9044871794871784,
+      "mean_bound": 0.08374873327496464
+     }
+    },
+    "mean_target": 0.04815183318592625,
+    "known_outcomes": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "100/50": {
+    "replay": {
+     "all": {
+      "coverage": 0.9032692307692304,
+      "mean_bound": 0.07940815192544684
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.9027564102564094,
+      "mean_bound": 0.0796410818179518
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.904038461538461,
+      "mean_bound": 0.0813225416502957
+     }
+    },
+    "mean_target": 0.048137823494378916,
+    "known_outcomes": [
+     50.0,
+     50.0,
+     50.0
+    ]
+   },
+   "200/150": {
+    "replay": {
+     "all": {
+      "coverage": 0.9028205128205122,
+      "mean_bound": 0.07749480663689147
+     }
+    },
+    "random_effects": {
+     "all": {
+      "coverage": 0.8832692307692304,
+      "mean_bound": 0.07575448431352522
+     }
+    },
+    "wrapped": {
+     "all": {
+      "coverage": 0.9026282051282043,
+      "mean_bound": 0.07840639628903476
+     }
+    },
+    "mean_target": 0.048779376255719126,
+    "known_outcomes": [
+     150.0,
+     150.0,
+     150.0
+    ]
+   }
+  }
+ },
+ "volume_thirds": [
+  613.6666666666664,
+  1370.6666666666658
+ ],
+ "sex": {
+  "women": {
+   "model": {
+    "n": 519668,
+    "event_rate": 0.0482577337838774,
+    "mean_risk": 0.04664842045710916,
+    "auroc": 0.8703523021880059,
+    "brier": 0.03790171857332572
+   },
+   "n_hospitals": 355
+  },
+  "men": {
+   "model": {
+    "n": 487709,
+    "event_rate": 0.07133557100648133,
+    "mean_risk": 0.07028063783065623,
+    "auroc": 0.8285468938008785,
+    "brier": 0.05539654914601277
+   },
+   "n_hospitals": 314
+  }
+ },
+ "runtime_seconds": 114
+}
